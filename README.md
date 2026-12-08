@@ -1,9 +1,5 @@
 # 🩺 MediRead — Healthcare Triage & Lab Report Explainer
 
-![Next.js](https://shields.io)
-![TypeScript](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![FastAPI](https://shields.io)
 
 **Turn intimidating medical lab reports into calm, plain-language explanations before you talk to a doctor.**
 
